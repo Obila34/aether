@@ -1,0 +1,9 @@
+node_modules
+dist
+.env
+.env.local
+*.log
+coverage
+assets-src
+firebase-debug.log
+.firebase

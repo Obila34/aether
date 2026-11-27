@@ -1,0 +1,19 @@
+rules_version = '2';
+// Aether: users may only read/write their own runs, and only gate-verified runs may be stored.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /users/{uid}/runs/{runId} {
+      allow read, delete: if request.auth != null && request.auth.uid == uid;
+      allow create, update: if request.auth != null
+        && request.auth.uid == uid
+        && request.resource.data.ownerUid == uid
+        && request.resource.data.runId == runId
+        && request.resource.data.isValid == true
+        && request.resource.data.status in ['VERIFIED_LOCAL', 'SYNTHESIZED', 'SYNTHESIS_FAILED']
+        && request.resource.data.schemaVersion is int;
+    }
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

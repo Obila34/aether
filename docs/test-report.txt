@@ -1,0 +1,130 @@
+ ✓ src/core/__tests__/airgap.test.ts > AirgapGuard > blocks and records fetch while engaged, then restores it
+ ✓ src/core/__tests__/airgap.test.ts > AirgapGuard > is re-entrant
+ ✓ src/core/__tests__/airgap.test.ts > AirgapGuard > blocks XHR, sendBeacon, WebSocket and EventSource on a browser-like global
+ ✓ src/core/__tests__/linalg.test.ts > rref / rank / null spaces > computes rank of a rank-deficient matrix
+ ✓ src/core/__tests__/linalg.test.ts > rref / rank / null spaces > produces reduced row echelon form
+ ✓ src/core/__tests__/linalg.test.ts > rref / rank / null spaces > null space vectors satisfy A·x = 0 and are integer-snapped
+ ✓ src/core/__tests__/linalg.test.ts > rref / rank / null spaces > left null space of a stoichiometric matrix gives conserved moieties (E + S ⇌ ES → E + P)
+ ✓ src/core/__tests__/linalg.test.ts > eigenvalues (ELMHES + HQR) > diagonal & triangular
+ ✓ src/core/__tests__/linalg.test.ts > eigenvalues (ELMHES + HQR) > rotation has ±i
+ ✓ src/core/__tests__/linalg.test.ts > eigenvalues (ELMHES + HQR) > symmetric 3×3
+ ✓ src/core/__tests__/linalg.test.ts > eigenvalues (ELMHES + HQR) > companion matrix recovers polynomial roots (x−1)(x−2)(x−3)(x−4)
+ ✓ src/core/__tests__/linalg.test.ts > eigenvalues (ELMHES + HQR) > complex pair + real eigenvalue of a non-normal matrix
+ ✓ src/core/__tests__/linalg.test.ts > eigenvalues (ELMHES + HQR) > trace and determinant invariants hold for a random 6×6
+ ✓ src/core/__tests__/linalg.test.ts > eigenvalues (ELMHES + HQR) > returns null on non-finite input and [] on empty
+ ✓ src/core/__tests__/schema.test.ts > structured-output contracts > fixtures conform to their schemas
+ ✓ src/core/__tests__/schema.test.ts > structured-output contracts > reports precise JSON paths for violations
+ ✓ src/core/__tests__/schema.test.ts > structured-output contracts > parses fenced or prose-wrapped model output
+ ✓ src/core/__tests__/schema.test.ts > structured-output contracts > normalises the flat reaction schema into the domain model
+ ✓ src/core/__tests__/schema.test.ts > structured-output contracts > maps the EXTERNAL sentinel to null endpoints
+ ✓ src/core/__tests__/schema.test.ts > structured-output contracts > returns SCHEMA violations instead of throwing
+ ✓ src/core/__tests__/formula.test.ts > parseFormula > C6H12O6
+ ✓ src/core/__tests__/formula.test.ts > parseFormula > H2O
+ ✓ src/core/__tests__/formula.test.ts > parseFormula > Ca(OH)2
+ ✓ src/core/__tests__/formula.test.ts > parseFormula > [Fe(CN)6]^3-
+ ✓ src/core/__tests__/formula.test.ts > parseFormula > K4[Fe(CN)6]
+ ✓ src/core/__tests__/formula.test.ts > parseFormula > CuSO4·5H2O
+ ✓ src/core/__tests__/formula.test.ts > parseFormula > CuSO4*5H2O
+ ✓ src/core/__tests__/formula.test.ts > parseFormula > H+
+ ✓ src/core/__tests__/formula.test.ts > parseFormula > OH-
+ ✓ src/core/__tests__/formula.test.ts > parseFormula > HPO4^2-
+ ✓ src/core/__tests__/formula.test.ts > parseFormula > Fe^+3
+ ✓ src/core/__tests__/formula.test.ts > parseFormula > SO4--
+ ✓ src/core/__tests__/formula.test.ts > parseFormula > C10H12N5O13P3^4-
+ ✓ src/core/__tests__/formula.test.ts > parseFormula > CH1.8O0.5N0.2
+ ✓ src/core/__tests__/formula.test.ts > parseFormula > Co
+ ✓ src/core/__tests__/formula.test.ts > parseFormula > CO
+ ✓ src/core/__tests__/formula.test.ts > parseFormula > rejects ""
+ ✓ src/core/__tests__/formula.test.ts > parseFormula > rejects "Xx2"
+ ✓ src/core/__tests__/formula.test.ts > parseFormula > rejects "C6H12O6)"
+ ✓ src/core/__tests__/formula.test.ts > parseFormula > rejects "(CH2"
+ ✓ src/core/__tests__/formula.test.ts > parseFormula > rejects "h2o"
+ ✓ src/core/__tests__/formula.test.ts > parseFormula > rejects "C0H2"
+ ✓ src/core/__tests__/formula.test.ts > parseFormula > rejects "+"
+ ✓ src/core/__tests__/formula.test.ts > parseFormula > rejects "C6 H12"
+ ✓ src/core/__tests__/formula.test.ts > parseFormula > rejects "NaCl+-"
+ ✓ src/core/__tests__/formula.test.ts > parseFormula > computes molar mass of glucose
+ ✓ src/core/__tests__/formula.test.ts > parseFormula > returns null molar mass for untabulated elements
+ ✓ src/core/__tests__/formula.test.ts > parseReactionEquation > parses spaced and attached coefficients
+ ✓ src/core/__tests__/formula.test.ts > parseReactionEquation > keeps ionic charges and detects reversibility
+ ✓ src/core/__tests__/formula.test.ts > parseReactionEquation > supports fractional coefficients, unicode arrows and empty sides
+ ✓ src/core/__tests__/formula.test.ts > parseReactionEquation > rejects malformed equations
+ ✓ src/firebase/__tests__/capabilities.test.ts > probeDeviceCapabilities > reports ready when Chrome says the model is available, using the same createOptions as the SDK
+ ✓ src/firebase/__tests__/capabilities.test.ts > probeDeviceCapabilities > explains a missing Prompt API with the exact chrome://flags remediation
+ ✓ src/firebase/__tests__/capabilities.test.ts > probeDeviceCapabilities > distinguishes downloadable / downloading and points to initializeDeviceModel
+ ✓ src/firebase/__tests__/capabilities.test.ts > probeDeviceCapabilities > never throws: rejected, hanging, or nonsense availability() all degrade to "unavailable"
+ ✓ src/firebase/__tests__/capabilities.test.ts > probeDeviceCapabilities > flags old Chrome, non-Chrome browsers and insecure contexts
+ ✓ src/firebase/__tests__/capabilities.test.ts > probeDeviceCapabilities > detects the Chrome-extension context
+ ✓ src/firebase/__tests__/capabilities.test.ts > probeDeviceCapabilities > works on a bare global (Node) without throwing
+ ✓ src/firebase/__tests__/aiEngines.test.ts > SDK constants (firebase 13.4.0) > match the lowercase runtime values the core relies on
+ ✓ src/firebase/__tests__/aiEngines.test.ts > toFirebaseSchema > serialises to the Gemini responseSchema wire format with required[] derived from optionalProperties
+ ✓ src/firebase/__tests__/aiEngines.test.ts > Firebase AI Logic engines > local compiler: ONLY_ON_DEVICE + responseConstraint, instructions inlined, usage estimated
+ ✓ src/firebase/__tests__/aiEngines.test.ts > Firebase AI Logic engines > cloud synthesizer: ONLY_IN_CLOUD + responseMimeType/responseSchema + systemInstruction, real usage
+ ✓ src/firebase/__tests__/aiEngines.test.ts > Firebase AI Logic engines > fallback compiler: PREFER_ON_DEVICE configures both branches
+ ✓ src/firebase/__tests__/aiEngines.test.ts > Firebase AI Logic engines > reuses one GenerativeModel per (task, schema) because responseConstraint is fixed at construction
+ ✓ src/firebase/__tests__/aiEngines.test.ts > Firebase AI Logic engines > initializeLocalModel forwards download progress
+ ✓ src/core/__tests__/stoichiometry.test.ts > element & charge balance (E·S = 0) > accepts aerobic glucose oxidation
+ ✓ src/core/__tests__/stoichiometry.test.ts > element & charge balance (E·S = 0) > reports exact per-element residuals for unbalanced glucose oxidation
+ ✓ src/core/__tests__/stoichiometry.test.ts > element & charge balance (E·S = 0) > detects charge imbalance in ATP hydrolysis written without the proton
+ ✓ src/core/__tests__/stoichiometry.test.ts > element & charge balance (E·S = 0) > handles fractional coefficients within epsilon
+ ✓ src/core/__tests__/stoichiometry.test.ts > element & charge balance (E·S = 0) > builds the exact stoichiometric matrix for the hexokinase network
+ ✓ src/core/__tests__/stoichiometry.test.ts > element & charge balance (E·S = 0) > pinpoints the hallucinated proton omission
+ ✓ src/core/__tests__/stoichiometry.test.ts > element & charge balance (E·S = 0) > only declared exchange reactions may break balance
+ ✓ src/core/__tests__/stoichiometry.test.ts > structural validation > flags unknown references, duplicates, bad formulas and parameter domains
+ ✓ src/core/__tests__/stoichiometry.test.ts > structural validation > flags formula/charge disagreement
+ ✓ src/core/__tests__/stoichiometry.test.ts > structural validation > rejects invalid simulation horizons
+ ✓ src/core/__tests__/stoichiometry.test.ts > structural validation > strict mode promotes warnings to errors
+ ✓ src/core/__tests__/stoichiometry.test.ts > thermodynamic consistency (Wegscheider) > accepts a cycle whose equilibrium constants multiply to 1
+ ✓ src/core/__tests__/stoichiometry.test.ts > thermodynamic consistency (Wegscheider) > rejects a perpetual-motion cycle with the exact log residual
+ ✓ src/core/__tests__/flux.test.ts > flux / compartment mass balance (ΔC = inflow − outflow − sink) > closes a balanced forest carbon budget
+ ✓ src/core/__tests__/flux.test.ts > flux / compartment mass balance (ΔC = inflow − outflow − sink) > reports exact residuals when telemetry disagrees with the fluxes
+ ✓ src/core/__tests__/flux.test.ts > flux / compartment mass balance (ΔC = inflow − outflow − sink) > rejects physically meaningless fluxes
+ ✓ src/core/__tests__/flux.test.ts > flux / compartment mass balance (ΔC = inflow − outflow − sink) > integrates the budget and conserves total carbon to machine precision
+ ✓ src/core/__tests__/ode.test.ts > RK4 integrator > is 4th-order accurate (error ratio ≈ 16 when h halves)
+ ✓ src/core/__tests__/ode.test.ts > RK4 integrator > adaptive integration matches exp(−t) to tolerance on the output grid
+ ✓ src/core/__tests__/ode.test.ts > RK4 integrator > conserves harmonic-oscillator energy closely
+ ✓ src/core/__tests__/ode.test.ts > RK4 integrator > is bit-for-bit deterministic
+ ✓ src/core/__tests__/ode.test.ts > RK4 integrator > flags a negative concentration instead of silently returning it
+ ✓ src/core/__tests__/ode.test.ts > RK4 integrator > flags non-finite states
+ ✓ src/core/__tests__/ode.test.ts > RK4 integrator > flags finite-time blow-up (y′ = y², y(0)=1 diverges at t = 1)
+ ✓ src/core/__tests__/ode.test.ts > RK4 integrator > stops on step-budget exhaustion for stiff systems
+ ✓ src/core/__tests__/ode.test.ts > kinetic simulation > first-order A → B follows A(t) = A0·e^(−kt)
+ ✓ src/core/__tests__/ode.test.ts > kinetic simulation > reversible A ⇌ B reaches B/A = kf/kr with a single negative eigenvalue −(kf+kr)
+ ✓ src/core/__tests__/ode.test.ts > kinetic simulation > Michaelis–Menten S → P obeys the integrated rate law Km·ln(S0/S) + (S0 − S) = Vmax·t
+ ✓ src/core/__tests__/ode.test.ts > kinetic simulation > competitive inhibition slows hexokinase flux
+ ✓ src/core/__tests__/ode.test.ts > kinetic simulation > autocatalysis is flagged as an unstable eigenvalue (warning; error in strict mode)
+ ✓ src/core/__tests__/ode.test.ts > kinetic simulation > full hexokinase network verifies, is deterministic, and preserves the adenylate pool
+ ✓ src/core/__tests__/ode.test.ts > kinetic simulation > hypoxic ATP crash: element-balanced but kinetically impossible network is blocked dynamically
+ ✓ src/core/__tests__/ode.test.ts > kinetic simulation > a mass-balanced network with an impossible rate law is caught dynamically
+ ✓ src/core/__tests__/hybridOrchestrator.test.ts > state machine > transition table forbids cloud escalation from anywhere but the gate
+ ✓ src/core/__tests__/hybridOrchestrator.test.ts > 1 · valid input: local compile → gate pass → deterministic RK4 > stays fully local when synthesis is not requested
+ ✓ src/core/__tests__/hybridOrchestrator.test.ts > 1 · valid input: local compile → gate pass → deterministic RK4 > sends the on-device model the instructions and the structured-output schema
+ ✓ src/core/__tests__/hybridOrchestrator.test.ts > 1 · valid input: local compile → gate pass → deterministic RK4 > produces identical trajectories for identical inputs
+ ✓ src/core/__tests__/hybridOrchestrator.test.ts > 1 · valid input: local compile → gate pass → deterministic RK4 > escalates to ONLY_IN_CLOUD with only the verified graph when synthesis is requested
+ ✓ src/core/__tests__/hybridOrchestrator.test.ts > 1 · valid input: local compile → gate pass → deterministic RK4 > handles flux-network telemetry the same way
+ ✓ src/core/__tests__/hybridOrchestrator.test.ts > 2 · hallucinated stoichiometry: caught, self-corrected locally, cloud-gated > repairs a dropped proton on-device using the exact residuals, then unlocks the cloud
+ ✓ src/core/__tests__/hybridOrchestrator.test.ts > 2 · hallucinated stoichiometry: caught, self-corrected locally, cloud-gated > blocks cloud escalation entirely when conservation still fails after max_local_retries
+ ✓ src/core/__tests__/hybridOrchestrator.test.ts > 2 · hallucinated stoichiometry: caught, self-corrected locally, cloud-gated > respects a Remote Config max_local_retries of 0
+ ✓ src/core/__tests__/hybridOrchestrator.test.ts > 2 · hallucinated stoichiometry: caught, self-corrected locally, cloud-gated > treats malformed JSON as a schema violation and repairs it locally
+ ✓ src/core/__tests__/hybridOrchestrator.test.ts > 3 · offline airgap: stages 1–2 run with zero network requests > completes locally, skips the cloud, and records zero network attempts
+ ✓ src/core/__tests__/hybridOrchestrator.test.ts > 3 · offline airgap: stages 1–2 run with zero network requests > runs the self-correction loop under airgap too
+ ✓ src/core/__tests__/hybridOrchestrator.test.ts > 3 · offline airgap: stages 1–2 run with zero network requests > measures (and blocks) any engine that tries to reach the network during an airgapped run
+ ✓ src/core/__tests__/hybridOrchestrator.test.ts > 3 · offline airgap: stages 1–2 run with zero network requests > never falls back to a cloud-capable compiler under airgap, even if Remote Config allows it
+ ✓ src/core/__tests__/hybridOrchestrator.test.ts > 3 · offline airgap: stages 1–2 run with zero network requests > treats a real offline device like the airgap for Stage 3
+ ✓ src/core/__tests__/hybridOrchestrator.test.ts > inference-source verification & fallback policy > fails the run if an ONLY_ON_DEVICE engine reports in_cloud
+ ✓ src/core/__tests__/hybridOrchestrator.test.ts > inference-source verification & fallback policy > fails cleanly when the on-device model is unavailable and fallback is off (default)
+ ✓ src/core/__tests__/hybridOrchestrator.test.ts > inference-source verification & fallback policy > uses PREFER_ON_DEVICE only when allow_cloud_compiler_fallback is true and online
+ ✓ src/core/__tests__/hybridOrchestrator.test.ts > inference-source verification & fallback policy > keeps the verified result when cloud synthesis returns garbage
+ ✓ src/core/__tests__/hybridOrchestrator.test.ts > inference-source verification & fallback policy > honours AbortSignal between stages
+ ✓ src/core/__tests__/hybridOrchestrator.test.ts > inference-source verification & fallback policy > emits a complete event carrying the result
+ ✓ src/firebase/__tests__/runtimeConfig.test.ts > Remote Config contract > defaults cover every key with the documented values
+ ✓ src/firebase/__tests__/runtimeConfig.test.ts > Remote Config contract > clamps hostile or mistyped console values
+ ✓ src/firebase/__tests__/runtimeConfig.test.ts > Remote Config contract > reads through the getNumber/getBoolean/getString interface
+ ✓ src/firebase/__tests__/telemetryAndPersistence.test.ts > telemetry store > tracks inferenceSource, latency, tokens and conservation status across a hybrid run
+ ✓ src/firebase/__tests__/telemetryAndPersistence.test.ts > telemetry store > caps the audit log ring buffer
+ ✓ src/firebase/__tests__/telemetryAndPersistence.test.ts > telemetry store > mirrors online/offline events
+ ✓ src/firebase/__tests__/telemetryAndPersistence.test.ts > Firestore serialisation > produces a Firestore-legal document (no nested arrays, no undefined, bounded size)
+ ✓ src/firebase/__tests__/telemetryAndPersistence.test.ts > Firestore serialisation > refuses to persist an unverified run
+ ✓ src/firebase/__tests__/telemetryAndPersistence.test.ts > Firestore serialisation > hasNestedArray detects violations
+ Test Files  12 passed (12)
+      Tests  128 passed (128)

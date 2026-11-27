@@ -1,0 +1,47 @@
+/* Aether design tokens — shared verbatim by the story and the workbench. */
+@import '@fontsource/inter-tight/400.css';
+@import '@fontsource/inter-tight/500.css';
+@import '@fontsource/inter-tight/600.css';
+@import '@fontsource/jetbrains-mono/400.css';
+@import '@fontsource/jetbrains-mono/500.css';
+
+:root {
+  --ink: #10291a;
+  --ink2: #2c4434;
+  --mist: #e7ebe8;
+  --paper: #f6f7f4;
+  --lime: #c6f35c;
+  --lime2: #a9dd3a;
+  --glass: rgba(244, 247, 243, 0.16);
+  --line: rgba(255, 255, 255, 0.28);
+
+  /* Derived roles */
+  --glass-dark: rgba(40, 58, 44, 0.32);
+  --hair: rgba(16, 41, 26, 0.12);
+  --hair-strong: rgba(16, 41, 26, 0.22);
+  --ink-muted: rgba(16, 41, 26, 0.62);
+  --ink-faint: rgba(16, 41, 26, 0.42);
+  --on-dark: #f4f7f3;
+  --on-dark-muted: rgba(244, 247, 243, 0.66);
+  --danger: #d03b3b;
+  --danger-soft: rgba(208, 59, 59, 0.1);
+  --warn: #c98500;
+
+  --font-sans: 'Inter Tight', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Consolas, monospace;
+
+  --radius-panel: 22px;
+  --radius-chip: 3px;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-inout: cubic-bezier(0.7, 0, 0.2, 1);
+
+  /* Chart series (validated: dataviz reference categorical order, light surface #f6f7f4) */
+  --series-1: #2a78d6;
+  --series-2: #eb6834;
+  --series-3: #1baf7a;
+  --series-4: #eda100;
+  --series-5: #e87ba4;
+  --series-6: #008300;
+  --series-7: #6250d6;
+  --series-8: #e34948;
+}

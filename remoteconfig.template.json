@@ -1,0 +1,60 @@
+{
+    "parameters":  {
+                       "max_local_retries":  {
+                                                 "defaultValue":  {
+                                                                      "value":  "2"
+                                                                  },
+                                                 "description":  "Local on-device self-correction attempts before the gate blocks (clamped 0-5)",
+                                                 "valueType":  "NUMBER"
+                                             },
+                       "ode_step_size":  {
+                                             "defaultValue":  {
+                                                                  "value":  "0.05"
+                                                              },
+                                             "description":  "Maximum RK4 step in minutes (adaptive below this)",
+                                             "valueType":  "NUMBER"
+                                         },
+                       "strict_conservation_mode":  {
+                                                        "defaultValue":  {
+                                                                             "value":  "true"
+                                                                         },
+                                                        "description":  "Promote warnings (unstable eigenvalues, moiety drift) to gate-blocking errors",
+                                                        "valueType":  "BOOLEAN"
+                                                    },
+                       "allow_cloud_compiler_fallback":  {
+                                                             "defaultValue":  {
+                                                                                  "value":  "false"
+                                                                              },
+                                                             "description":  "Allow PREFER_ON_DEVICE compile when Gemini Nano is unavailable (never under airgap)",
+                                                             "valueType":  "BOOLEAN"
+                                                         },
+                       "conservation_epsilon":  {
+                                                    "defaultValue":  {
+                                                                         "value":  "0.000000001"
+                                                                     },
+                                                    "description":  "Absolute atom/charge residual tolerance (clamped to \u003c= 1e-6)",
+                                                    "valueType":  "NUMBER"
+                                                },
+                       "cloud_model_name":  {
+                                                "defaultValue":  {
+                                                                     "value":  "gemini-3.5-flash-lite"
+                                                                 },
+                                                "description":  "Stage-3 ONLY_IN_CLOUD model id",
+                                                "valueType":  "STRING"
+                                            },
+                       "max_simulation_steps":  {
+                                                    "defaultValue":  {
+                                                                         "value":  "200000"
+                                                                     },
+                                                    "description":  "Hard cap on RK4 accepted+rejected steps",
+                                                    "valueType":  "NUMBER"
+                                                },
+                       "local_compile_timeout_ms":  {
+                                                        "defaultValue":  {
+                                                                             "value":  "300000"
+                                                                         },
+                                                        "description":  "Abort an on-device (Gemini Nano) call after this many ms (clamped 10000-600000)",
+                                                        "valueType":  "NUMBER"
+                                                    }
+                   }
+}

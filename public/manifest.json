@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Aether — Deterministic Hybrid AI",
+  "short_name": "Aether",
+  "version": "0.1.0",
+  "description": "Gemini Nano compiles on-device, conservation laws decide, the cloud only sees what is physically true.",
+  "minimum_chrome_version": "139",
+  "action": {
+    "default_title": "Open Aether"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": [],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'; connect-src 'self' https://*.googleapis.com https://*.firebaseio.com https://*.google.com https://*.gstatic.com"
+  },
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAunJLOS9M73yAunfiuboAa/ArjoyNrwjV60yTvP8qXJaa4jgEThQyXK13DbjU8718bULzEcmg2efZ3MjT6r1wRVccHtPQ1GcqTzVn2Q4dz3vf2FSGgt0+7bUnJboEaFFyW9S7fjyAYO6rIi3itCi6IYan+L+PI1e7QWMk0B1M9B4Szy3Q1m+rPqimXzRQqdtuMy8OCgzioC2FuIr4vOnIQQnwiEYJ7tBnsUhakgSpJRLT0ffOksOFzvn86vur/T/NGsek0aItITBlzyAadOgzZF5d4MerhwrLBRJErO/Uzu6uo9DrZ8LyUwxR7Bnmis6+Imx57nhiOMtlhozTd+FUfwIDAQAB"
+}
